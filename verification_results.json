@@ -1,0 +1,27 @@
+{
+  "prediction_exact_match": true,
+  "max_absolute_log_prediction_difference": 0.0,
+  "rows": 215178,
+  "publication_keys": 206,
+  "curves": 908,
+  "metrics": {
+    "train": {
+      "rows": 165545,
+      "r2": 0.8777375784529053,
+      "mae": 0.698360548050774,
+      "rmse": 0.9855631076958224
+    },
+    "validation": {
+      "rows": 28723,
+      "r2": 0.7874359087552546,
+      "mae": 1.002364237319689,
+      "rmse": 1.2881833863100753
+    },
+    "test": {
+      "rows": 20910,
+      "r2": 0.6673403918871457,
+      "mae": 1.353200254136275,
+      "rmse": 1.8054917872206573
+    }
+  }
+}

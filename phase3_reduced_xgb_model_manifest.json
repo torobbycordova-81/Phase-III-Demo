@@ -1,0 +1,21 @@
+{
+  "training_rows": 165545,
+  "train_publications": 164,
+  "numeric": [
+    "ln_deltaK",
+    "R_ratio",
+    "temperature_C",
+    "frequency_Hz"
+  ],
+  "categorical": [
+    "environment_canonical",
+    "material_family_canonical",
+    "manufacturing_method"
+  ],
+  "frequency_transformation": "ln(1+frequency_Hz) BEFORE pipeline",
+  "target": "ln_dadN",
+  "prediction": "exp(model output)",
+  "source": "phase3_am2022_metadata_augmented_no_overwrite.csv.gz",
+  "split": "original_AM_train_pool and new_source_train_pool only",
+  "model": "shallower XGBoost 240 trees depth 3"
+}
